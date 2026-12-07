@@ -43,3 +43,4 @@ Atlassian.Sourcetree
 Insecure.Nmap
 BORIS.BORIS
 GraphPad.Prism
+Microsoft.SQLServerManagementStudio.22
